@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t">
+  <title id="t">Phạm Công Thiệp, Mobile Developer: Flutter and Android</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#02569B"/>
+      <stop offset="1" stop-color="#0B1F3A"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .card { opacity: 1; transform-box: fill-box; animation: rise 6s ease-in-out infinite; }
+      .c2 { animation-delay: .4s; }
+      .c3 { animation-delay: .8s; }
+      .star { fill: #FFFFFF; opacity: 1; animation: twinkle 3s ease-in-out infinite; }
+      @keyframes rise {
+        0% { opacity: 0; transform: translateY(14px); }
+        15%, 85% { opacity: 1; transform: translateY(0); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes twinkle { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+
+  <g>
+    <circle class="star" cx="40" cy="30" r="1.6"/>
+    <circle class="star" cx="180" cy="230" r="1.2" style="animation-delay:.5s"/>
+    <circle class="star" cx="320" cy="22" r="1.8" style="animation-delay:1.1s"/>
+    <circle class="star" cx="460" cy="240" r="1.3" style="animation-delay:1.7s"/>
+    <circle class="star" cx="560" cy="40" r="1.5" style="animation-delay:.8s"/>
+    <circle class="star" cx="640" cy="200" r="1.2" style="animation-delay:2.2s"/>
+    <circle class="star" cx="700" cy="70" r="1.9" style="animation-delay:.3s"/>
+    <circle class="star" cx="730" cy="230" r="1.4" style="animation-delay:1.4s"/>
+    <circle class="star" cx="970" cy="40" r="1.6" style="animation-delay:2.6s"/>
+    <circle class="star" cx="960" cy="220" r="1.2" style="animation-delay:.9s"/>
+    <circle class="star" cx="610" cy="120" r="1.1" style="animation-delay:1.9s"/>
+    <circle class="star" cx="400" cy="205" r="1.5" style="animation-delay:2.4s"/>
+  </g>
+
+  <g>
+    <text x="60" y="72" font-size="14" font-weight="600" letter-spacing="4" fill="#FFCA28">HELLO, I'M</text>
+    <text x="60" y="130" font-size="52" font-weight="700" fill="#FFFFFF">Phạm Công Thiệp</text>
+    <text x="60" y="170" font-size="22" fill="#13B9FD">Mobile Developer · Flutter &amp; Android</text>
+    <text x="60" y="204" font-size="16" fill="#C9D1D9">Mobile Marvels, Woven By PCT Innovations</text>
+  </g>
+
+  <g>
+    <rect x="790" y="24" width="120" height="212" rx="20" fill="#0B1F3A" fill-opacity=".55" stroke="#13B9FD" stroke-width="3"/>
+    <rect x="828" y="32" width="44" height="8" rx="4" fill="#13B9FD"/>
+    <rect class="card" x="804" y="56" width="92" height="48" rx="10" fill="#13B9FD" fill-opacity=".85"/>
+    <rect class="card c2" x="804" y="114" width="92" height="48" rx="10" fill="#FFCA28" fill-opacity=".85"/>
+    <rect class="card c3" x="804" y="172" width="92" height="48" rx="10" fill="#4FC3F7" fill-opacity=".85"/>
+    <rect x="836" y="226" width="28" height="4" rx="2" fill="#13B9FD" fill-opacity=".7"/>
+  </g>
+</svg>

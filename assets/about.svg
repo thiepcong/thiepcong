@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="t">
+  <title id="t">thiep.dart: class Thiep extends MobileDeveloper</title>
+  <defs>
+    <style>
+      text { font-family: 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; fill: #C9D1D9; white-space: pre; }
+      .tab { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; font-size: 13px; fill: #C9D1D9; }
+      .ln { fill: #6E7681; }
+      .k { fill: #FF7B72; }
+      .ty { fill: #FFCA28; }
+      .s { fill: #A5D6FF; }
+      .n { fill: #13B9FD; }
+      .line { opacity: 1; animation: reveal .5s ease-out both; }
+      .l1 { animation-delay: .25s; } .l2 { animation-delay: .5s; } .l3 { animation-delay: .75s; }
+      .l4 { animation-delay: 1s; } .l5 { animation-delay: 1.25s; } .l6 { animation-delay: 1.5s; }
+      .l7 { animation-delay: 1.75s; } .l8 { animation-delay: 2s; } .l9 { animation-delay: 2.25s; }
+      .l10 { animation-delay: 2.5s; } .l11 { animation-delay: 2.75s; }
+      .caret { fill: #13B9FD; animation: blink 1s steps(1) infinite; }
+      @keyframes reveal { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+      @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="418" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <path d="M1 44 H999" stroke="#30363D" stroke-width="1"/>
+  <circle cx="26" cy="23" r="6" fill="#FF5F56"/>
+  <circle cx="46" cy="23" r="6" fill="#FFBD2E"/>
+  <circle cx="66" cy="23" r="6" fill="#27C93F"/>
+  <rect x="92" y="10" width="110" height="34" rx="6" fill="#161B22" stroke="#30363D"/>
+  <rect x="93" y="38" width="108" height="8" fill="#161B22"/>
+  <text class="tab" x="147" y="31" text-anchor="middle">thiep.dart</text>
+
+  <g transform="translate(0 78)">
+    <g class="line l0"><text class="ln" x="30" y="0">1</text><text x="70" y="0"><tspan class="k">class</tspan> <tspan class="ty">Thiep</tspan> <tspan class="k">extends</tspan> <tspan class="ty">MobileDeveloper</tspan> {</text></g>
+    <g class="line l1"><text class="ln" x="30" y="26">2</text><text x="70" y="26">  <tspan class="k">final</tspan> <tspan class="ty">String</tspan> name = <tspan class="s">'Phạm Công Thiệp'</tspan>;</text></g>
+    <g class="line l2"><text class="ln" x="30" y="52">3</text><text x="70" y="52">  <tspan class="k">final</tspan> <tspan class="ty">String</tspan> home = <tspan class="s">'Ha Noi, Viet Nam'</tspan>;</text></g>
+    <g class="line l3"><text class="ln" x="30" y="78">4</text><text x="70" y="78">  <tspan class="k">final</tspan> <tspan class="ty">String</tspan> school = <tspan class="s">'PTIT - Posts and Telecommunications Institute of Technology'</tspan>;</text></g>
+    <g class="line l4"><text class="ln" x="30" y="104">5</text><text x="70" y="104">  <tspan class="k">final</tspan> <tspan class="ty">List&lt;String&gt;</tspan> mobile = [<tspan class="s">'Flutter'</tspan>, <tspan class="s">'Dart'</tspan>, <tspan class="s">'Kotlin'</tspan>, <tspan class="s">'Java'</tspan>, <tspan class="s">'Swift'</tspan>];</text></g>
+    <g class="line l5"><text class="ln" x="30" y="130">6</text><text x="70" y="130">  <tspan class="k">final</tspan> <tspan class="ty">List&lt;String&gt;</tspan> backend = [<tspan class="s">'Firebase'</tspan>, <tspan class="s">'Django'</tspan>, <tspan class="s">'MySQL'</tspan>, <tspan class="s">'MongoDB'</tspan>];</text></g>
+    <g class="line l6"><text class="ln" x="30" y="156">7</text><text x="70" y="156">  <tspan class="k">final</tspan> <tspan class="ty">int</tspan> appsOnGooglePlay = <tspan class="n">10</tspan>;</text></g>
+    <g class="line l7"><text class="ln" x="30" y="182">8</text><text x="70" y="182">  <tspan class="k">final</tspan> <tspan class="ty">String</tspan> motto = <tspan class="s">'Keep learning, keep growing'</tspan>;</text></g>
+    <g class="line l8"><text class="ln" x="30" y="208">9</text></g>
+    <g class="line l9"><text class="ln" x="30" y="234">10</text><text x="70" y="234">  <tspan class="n">@override</tspan></text></g>
+    <g class="line l10"><text class="ln" x="30" y="260">11</text><text x="70" y="260">  <tspan class="ty">Widget</tspan> build(<tspan class="ty">BuildContext</tspan> context) =&gt; <tspan class="k">const</tspan> <tspan class="ty">ShipToPlayStore</tspan>();</text></g>
+    <g class="line l11"><text class="ln" x="30" y="286">12</text><text x="70" y="286">}</text></g>
+    <rect class="caret" x="84" y="272" width="9" height="18"/>
+  </g>
+</svg>
