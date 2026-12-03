@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Today I begin a new life. I will greet this day with love in my heart.”*
+> *“Sometimes, the only way to evolve is to open ourselves fully.”*
 >
-> — **Og Mandino**
+> — **Kamal Ravikant**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-02 (ICT)</sub>
+<sub>Last refreshed: 2026-12-03 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>

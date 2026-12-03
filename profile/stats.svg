@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ph&#7841;m C&#244;ng Thi&#7879;p&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 157, Total Commits  : 3095, Total PRs: 7, Total Issues: 1, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 157, Total Commits  : 3097, Total PRs: 7, Total Issues: 1, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 133.94628584064577;
+        stroke-dashoffset: 133.93949450438654;
       }
     }
   
