@@ -5,13 +5,12 @@ import json
 import re
 import sys
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 QUOTE_START, QUOTE_END = "<!-- QUOTE:START -->", "<!-- QUOTE:END -->"
 UPDATED_START, UPDATED_END = "<!-- UPDATED:START -->", "<!-- UPDATED:END -->"
-ICT = timezone(timedelta(hours=7))
 
 
 def fetch_quote() -> tuple[str, str] | None:
@@ -43,10 +42,10 @@ def main() -> None:
         if marker not in original:
             sys.exit(f"README.md is missing {marker}")
 
-    date = datetime.now(ICT).date().isoformat()
-    stamp = f"<sub>Last refreshed: {date} (ICT)</sub>"
+    # The contribution graph buckets commits by UTC day; one refresh per UTC day.
+    date = datetime.now(timezone.utc).date().isoformat()
+    stamp = f"<sub>Last refreshed: {date} (UTC)</sub>"
     if stamp in original:
-        # Backup schedule run: today's refresh already landed, keep the README as is.
         print(f"updated quote=False date={date} (already refreshed today)")
         return
 

@@ -2,10 +2,10 @@ name: Profile refresh
 
 on:
   schedule:
-    # GitHub may delay or drop scheduled runs at busy times, so use off-peak minutes
-    # and a backup run; tools/daily.py is a no-op once today's refresh has landed.
-    - cron: '17 1 * * *'   # 08:17 ICT daily
-    - cron: '43 13 * * *'  # 20:43 ICT backup
+    # GitHub delays scheduled runs under load and silently drops some (this repo's
+    # 00:00 UTC jobs have started 4-19h late or not at all). Try every hour at an
+    # off-peak minute; the gate job makes every run after the day's first a no-op.
+    - cron: '23 * * * *'
   workflow_dispatch:
   push:
     branches: [ develop ]
@@ -19,7 +19,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        # The contribution graph buckets commits by UTC day, so "today" is a UTC date.
+        run: |
+          if [ "${{ github.event_name }}" = schedule ] && grep -qF "Last refreshed: $(date -u +%F) (UTC)" README.md; then
+            echo "Today's refresh already landed"; echo run=false >> "$GITHUB_OUTPUT"
+          else
+            echo run=true >> "$GITHUB_OUTPUT"
+          fi
+
   refresh:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -103,7 +120,7 @@ jobs:
           git config user.email "thiepcong12@gmail.com"
           git add -A -- README.md $(ls -d dist profile 2>/dev/null)
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
-          git commit -m "chore: daily profile refresh $(TZ=Asia/Ho_Chi_Minh date +%F)"
+          git commit -m "chore: daily profile refresh $(date -u +%F)"
           for attempt in 1 2 3; do
             git pull --rebase origin develop && git push origin HEAD:develop && exit 0
             echo "Push attempt $attempt failed, retrying"; sleep $((attempt * 10))
