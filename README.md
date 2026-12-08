@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Be - don't try to become”*
+> *“All men who have achieved great things have been great dreamers.”*
 >
-> — **Osho**
+> — **Orison Swett Marden**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-07 (UTC)</sub>
+<sub>Last refreshed: 2026-12-08 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
