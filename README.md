@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“The time is now, the place is here. Stay in the present.”*
+> *“Fear does not have any special power unless you empower it by submitting to it.”*
 >
-> — **Dan Millman**
+> — **Les Brown**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-09 (UTC)</sub>
+<sub>Last refreshed: 2026-12-10 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
