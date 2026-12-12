@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Fear does not have any special power unless you empower it by submitting to it.”*
+> *“Nothing external to you has any power over you.”*
 >
-> — **Les Brown**
+> — **Ralph Waldo Emerson**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-11 (UTC)</sub>
+<sub>Last refreshed: 2026-12-12 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
