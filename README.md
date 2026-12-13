@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Nothing external to you has any power over you.”*
+> *“Surround yourself with people who take their work seriously, but not themselves, those who work hard and play hard.”*
 >
-> — **Ralph Waldo Emerson**
+> — **Colin Powell**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-12 (UTC)</sub>
+<sub>Last refreshed: 2026-12-13 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
