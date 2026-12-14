@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Surround yourself with people who take their work seriously, but not themselves, those who work hard and play hard.”*
+> *“The meaning of life is just to be alive. It is so plain and so obvious and so simple.”*
 >
-> — **Colin Powell**
+> — **Alan Watts**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-13 (UTC)</sub>
+<sub>Last refreshed: 2026-12-14 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
