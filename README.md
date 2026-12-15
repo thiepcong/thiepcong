@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“The meaning of life is just to be alive. It is so plain and so obvious and so simple.”*
+> *“Live as if you were to die tomorrow. Learn as if you were to live forever.”*
 >
-> — **Alan Watts**
+> — **Mahatma Gandhi**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-14 (UTC)</sub>
+<sub>Last refreshed: 2026-12-15 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
