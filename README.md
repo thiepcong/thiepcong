@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“A memory is a beautiful thing, it's almost a desire that you miss.”*
+> *“People often say that motivation doesn't last. Well, neither does bathing - that's why we recommend it daily.”*
 >
-> — **Gustave Flaubert**
+> — **Zig Ziglar**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-16 (UTC)</sub>
+<sub>Last refreshed: 2026-12-17 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
