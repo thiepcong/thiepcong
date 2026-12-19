@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“The harder you work for something, the greater you'll feel when you achieve it.”*
+> *“Nothing like a health problem to turn up the contrast dial for the rest of life.”*
 >
-> — **Colin R. Davis**
+> — **Naval Ravikant**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-18 (UTC)</sub>
+<sub>Last refreshed: 2026-12-19 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
