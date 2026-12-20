@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Nothing like a health problem to turn up the contrast dial for the rest of life.”*
+> *“One of the oldest human needs is having someone to wonder where you are when you don't come home at night.”*
 >
-> — **Naval Ravikant**
+> — **Margaret Mead**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-19 (UTC)</sub>
+<sub>Last refreshed: 2026-12-20 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
