@@ -75,9 +75,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“One of the oldest human needs is having someone to wonder where you are when you don't come home at night.”*
+> *“A good master leads you to the true master within. Only that master, who is your own higher self, can adequately answer all questions.”*
 >
-> — **Margaret Mead**
+> — **Ming-Dao Deng**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -87,7 +87,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=FFCA28&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-20 (UTC)</sub>
+<sub>Last refreshed: 2026-12-21 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
