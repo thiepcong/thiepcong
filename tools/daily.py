@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Refresh the README: Google Play apps, quote of the day, "last refreshed" stamp."""
 
+import base64
 import html
 import json
 import re
@@ -12,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 APPS = ROOT / "tools" / "apps.json"
+CARDS = ROOT / "assets" / "apps"
 DEVELOPER_ID = "5241296680413671492"
 APPS_START, APPS_END = "<!-- APPS:START -->", "<!-- APPS:END -->"
 QUOTE_START, QUOTE_END = "<!-- QUOTE:START -->", "<!-- QUOTE:END -->"
@@ -81,21 +83,45 @@ def refresh_apps() -> list[dict]:
     return apps
 
 
-def app_table(apps: list[dict]) -> str:
-    cells = []
+def app_card(app: dict) -> None:
+    """Write assets/apps/<id>.svg; keep the previous card if the icon fetch fails."""
+    try:
+        with urllib.request.urlopen(f"{app['icon']}=s128", timeout=20) as resp:
+            mime, data = resp.headers.get_content_type(), resp.read()
+    except Exception as exc:
+        print(f"warning: icon fetch failed for {app['id']}: {exc}", file=sys.stderr)
+        return
+    name = html.escape(app["name"])
+    if app["installs"] >= 10:  # "0+" and "1+" are noise
+        label, color = f"{app['label'].replace(',000+', 'K+')} downloads", "#22D3EE"
+    else:
+        label, color = "Google Play", "#A78BFA"
+    icon = f"data:{mime};base64,{base64.b64encode(data).decode()}"
+    card = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 172" width="160" height="172">
+  <style>text {{ font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; }}</style>
+  <rect x="1" y="1" width="158" height="170" rx="18" fill="#0F1527" stroke="{color}" stroke-opacity=".35" stroke-width="1.5"/>
+  <clipPath id="c"><rect x="42" y="18" width="76" height="76" rx="18"/></clipPath>
+  <image x="42" y="18" width="76" height="76" clip-path="url(#c)" href="{icon}"/>
+  <text x="80" y="122" font-size="13" font-weight="700" fill="#F9FAFB">{name}</text>
+  <rect x="22" y="136" width="116" height="22" rx="11" fill="{color}" fill-opacity=".14"/>
+  <text x="80" y="151" font-size="11" font-weight="600" fill="{color}">{label}</text>
+</svg>
+'''
+    CARDS.mkdir(exist_ok=True)
+    (CARDS / f"{app['id']}.svg").write_text(card, encoding="utf-8")
+
+
+def app_grid(apps: list[dict]) -> str:
+    """Centered, borderless row of cards; wraps after six."""
+    links = []
     for app in apps:
-        name = html.escape(app["name"])
-        downloads = ""
-        if app["installs"] >= 10:  # "0+" and "1+" are noise
-            downloads = f"<br/><sub>{app['label'].replace(',000+', 'K+')} downloads</sub>"
-        cells.append(
-            f'    <td align="center" width="25%">'
+        app_card(app)
+        links.append(
             f'<a href="https://play.google.com/store/apps/details?id={app["id"]}">'
-            f'<img src="{app["icon"]}=s128" width="64" alt="{name}"/><br/><sub><b>{name}</b></sub></a>'
-            f"{downloads}</td>\n"
+            f'<img src="assets/apps/{app["id"]}.svg" width="15.8%" alt="{html.escape(app["name"])}"/></a>'
         )
-    rows = ("  <tr>\n" + "".join(cells[i : i + 4]) + "  </tr>\n" for i in range(0, len(cells), 4))
-    return "<table>\n" + "".join(rows) + "</table>\n"
+    rows = ("\n".join(links[i : i + 6]) for i in range(0, len(links), 6))
+    return "<p>\n" + "\n<br/>\n".join(rows) + "\n</p>\n"
 
 
 def update_count(path: Path, pattern: str, total: int) -> None:
@@ -107,8 +133,8 @@ def update_count(path: Path, pattern: str, total: int) -> None:
 
 def update_apps() -> None:
     apps = refresh_apps()
-    games = app_table([a for a in apps if a["game"]])
-    others = app_table([a for a in apps if not a["game"]])
+    games = app_grid([a for a in apps if a["game"]])
+    others = app_grid([a for a in apps if not a["game"]])
     body = f"\n### 🎮 Games\n\n{games}\n### 🧰 Apps\n\n{others}"
     text = README.read_text(encoding="utf-8")
     README.write_text(replace_block(text, APPS_START, APPS_END, body), encoding="utf-8")

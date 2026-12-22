@@ -10,10 +10,10 @@
       .s { fill: #A5D6FF; }
       .n { fill: #22D3EE; }
       .line { opacity: 1; animation: reveal .5s ease-out both; }
-      .l1 { animation-delay: .25s; } .l2 { animation-delay: .5s; } .l3 { animation-delay: .75s; }
-      .l4 { animation-delay: 1s; } .l5 { animation-delay: 1.25s; } .l6 { animation-delay: 1.5s; }
-      .l7 { animation-delay: 1.75s; } .l8 { animation-delay: 2s; } .l9 { animation-delay: 2.25s; }
-      .l10 { animation-delay: 2.5s; } .l11 { animation-delay: 2.75s; } .l12 { animation-delay: 3s; }
+      .l1 { animation-delay: 0.08s; } .l2 { animation-delay: 0.16s; } .l3 { animation-delay: 0.24s; }
+      .l4 { animation-delay: 0.32s; } .l5 { animation-delay: 0.40s; } .l6 { animation-delay: 0.48s; }
+      .l7 { animation-delay: 0.56s; } .l8 { animation-delay: 0.64s; } .l9 { animation-delay: 0.72s; }
+      .l10 { animation-delay: 0.80s; } .l11 { animation-delay: 0.88s; } .l12 { animation-delay: 0.96s; }
       .caret { fill: #22D3EE; animation: blink 1s steps(1) infinite; }
       @keyframes reveal { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
       @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
