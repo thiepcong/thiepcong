@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Pham Cong Thiep, Software Engineer: mobile, backend and web."/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;17+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;Building+with+AI+agents;17+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/c%C3%B4ng-thi%E1%BB%87p-ph%E1%BA%A1m-6b2766281"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -21,6 +21,10 @@
 ## 🧭 What I do
 
 <img src="assets/focus.svg" width="100%" alt="Mobile: Flutter, Dart, Kotlin, Java, Swift. Web and desktop UI: React, Next.js, HTML, Java Swing. Backend: Java Spring, Django, Firebase. Data: MySQL, PostgreSQL, MongoDB."/>
+
+## 🤖 How I build with AI
+
+<img src="assets/ai.svg" width="100%" alt="AI toolkit: Antigravity, Claude Code, Codex, ChatGPT, Gemini. Workflow: spec, plan, build, test, review, ship. Rules: spec before code; AI drafts, I own it; prove it works; simple beats clever; never fail silently; design for people."/>
 
 ## 📦 Shipped on Google Play
 
