@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t">
+  <title id="t">What I do: mobile, UI, backend and data</title>
+  <style>text { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }</style>
+  <g transform="translate(0 0)">
+    <rect x="1" y="1" width="490" height="154" rx="16" fill="#0F1527" stroke="#22D3EE" stroke-opacity=".45" stroke-width="1.5"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#22D3EE" fill-opacity=".14"/>
+    <g transform="translate(46 46)" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-12" width="14" height="24" rx="3"/><path d="M-2 8h4"/></g>
+    <text x="84" y="44" font-size="21" font-weight="700" fill="#F9FAFB">Mobile</text>
+    <text x="84" y="65" font-size="14" fill="#22D3EE">Flutter · Dart · Kotlin · Java · Swift</text>
+    <text x="24" y="106" font-size="17" fill="#CBD5E1">Cross-platform and native apps,</text>
+    <text x="24" y="131" font-size="17" fill="#CBD5E1">with apps and games on Google Play.</text>
+  </g>
+  <g transform="translate(508 0)">
+    <rect x="1" y="1" width="490" height="154" rx="16" fill="#0F1527" stroke="#F472B6" stroke-opacity=".45" stroke-width="1.5"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#F472B6" fill-opacity=".14"/>
+    <g transform="translate(46 46)" fill="none" stroke="#F472B6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5-8l-8 8 8 8M5-8l8 8-8 8"/></g>
+    <text x="84" y="44" font-size="21" font-weight="700" fill="#F9FAFB">Web &amp; Desktop UI</text>
+    <text x="84" y="65" font-size="14" fill="#F472B6">React · Next.js · HTML · Java Swing</text>
+    <text x="24" y="106" font-size="17" fill="#CBD5E1">Web interfaces from plain HTML to Next.js,</text>
+    <text x="24" y="131" font-size="17" fill="#CBD5E1">and desktop apps with Java Swing.</text>
+  </g>
+  <g transform="translate(0 164)">
+    <rect x="1" y="1" width="490" height="154" rx="16" fill="#0F1527" stroke="#A78BFA" stroke-opacity=".45" stroke-width="1.5"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#A78BFA" fill-opacity=".14"/>
+    <g transform="translate(46 46)" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-11" y="-11" width="22" height="9" rx="2"/><rect x="-11" y="2" width="22" height="9" rx="2"/><path d="M-6-6.5h.1M-6 6.5h.1"/></g>
+    <text x="84" y="44" font-size="21" font-weight="700" fill="#F9FAFB">Backend</text>
+    <text x="84" y="65" font-size="14" fill="#A78BFA">Java Spring · Django · Firebase</text>
+    <text x="24" y="106" font-size="17" fill="#CBD5E1">APIs, auth and microservices</text>
+    <text x="24" y="131" font-size="17" fill="#CBD5E1">behind the product.</text>
+  </g>
+  <g transform="translate(508 164)">
+    <rect x="1" y="1" width="490" height="154" rx="16" fill="#0F1527" stroke="#34D399" stroke-opacity=".45" stroke-width="1.5"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="#34D399" fill-opacity=".14"/>
+    <g transform="translate(46 46)" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cy="-8" rx="10" ry="4"/><path d="M-10-8V8c0 2.2 4.500 4 10 4s10-1.8 10-4V-8M-10 0c0 2.2 4.500 4 10 4s10-1.8 10-4"/></g>
+    <text x="84" y="44" font-size="21" font-weight="700" fill="#F9FAFB">Data</text>
+    <text x="84" y="65" font-size="14" fill="#34D399">MySQL · PostgreSQL · MongoDB</text>
+    <text x="24" y="106" font-size="17" fill="#CBD5E1">Relational and document models</text>
+    <text x="24" y="131" font-size="17" fill="#CBD5E1">that fit the problem.</text>
+  </g>
+</svg>

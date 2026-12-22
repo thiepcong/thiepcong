@@ -48,15 +48,15 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-light.svg?color_snake=#02569B&color_dots=#ebedf0,#b3e5fc,#4fc3f7,#13b9fd,#02569b
-            dist/snake-dark.svg?palette=github-dark&color_snake=#FFCA28&color_dots=#161b22,#0b3d63,#02569b,#0288d1,#13b9fd
+            dist/snake-light.svg?color_snake=#6366f1&color_dots=#ebedf0,#ddd6fe,#a78bfa,#8b5cf6,#5b21b6
+            dist/snake-dark.svg?palette=github-dark&color_snake=#22d3ee&color_dots=#161b22,#312e81,#4f46e5,#8b5cf6,#c4b5fd
 
       - name: Stats card
         uses: stats-organization/github-readme-stats-action@v2
         continue-on-error: true
         with:
           card: stats
-          options: username=thiepcong&show_icons=true&include_all_commits=true&card_width=495&ring_color=13B9FD&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&show_icons=true&include_all_commits=true&card_width=495&ring_color=8B5CF6&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -66,7 +66,7 @@ jobs:
         continue-on-error: true
         with:
           card: top-langs
-          options: username=thiepcong&layout=compact&langs_count=8&card_width=495&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&layout=compact&langs_count=8&card_width=495&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -76,7 +76,7 @@ jobs:
         continue-on-error: true
         with:
           card: pin
-          options: username=thiepcong&repo=millionaire_mobile&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&repo=millionaire_mobile&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/pin-millionaire_mobile.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -86,7 +86,7 @@ jobs:
         continue-on-error: true
         with:
           card: pin
-          options: username=thiepcong&repo=vnpay-flutter&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&repo=vnpay-flutter&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/pin-vnpay-flutter.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -96,7 +96,7 @@ jobs:
         continue-on-error: true
         with:
           card: pin
-          options: username=thiepcong&repo=sudoku_mobile&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&repo=sudoku_mobile&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/pin-sudoku_mobile.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -106,7 +106,7 @@ jobs:
         continue-on-error: true
         with:
           card: pin
-          options: username=thiepcong&repo=ecommerve-microservice&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=13B9FD&icon_color=FFCA28&text_color=8B949E
+          options: username=thiepcong&repo=ecommerve-microservice&description_lines_count=2&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=8B949E
           path: profile/pin-ecommerve-microservice.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
