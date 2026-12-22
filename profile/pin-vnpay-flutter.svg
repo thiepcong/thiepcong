@@ -22,15 +22,15 @@
           }
           
     .description {
-      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;fill: #8B949E;
+      font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif;fill: #9CA3AF;
       
     }
-    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8B949E }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9CA3AF }
     .badge { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; }
-    .badge rect { opacity: 0.2; stroke: #8B949E }
-    .badge text { fill: #8B949E }
+    .badge rect { opacity: 0.2; stroke: #9CA3AF }
+    .badge text { fill: #9CA3AF }
 
-    .stat { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #8B949E }
+    .stat { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #9CA3AF }
     .stagger {
       opacity: 0;
       animation: fadeInAnimation 0.3s ease-in-out forwards;
@@ -78,12 +78,12 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="12"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#2A3150"
           width="399"
-          fill="#00000000"
-          stroke-opacity="0"
+          fill="#0F1527"
+          stroke-opacity="1"
         />
 
         
