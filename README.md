@@ -26,6 +26,7 @@
 
 <div align="center">
 
+<!-- APPS:START -->
 ### 🎮 Games
 
 <table>
@@ -62,6 +63,7 @@
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.equapi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ=s128" width="64" alt="Equapi"/><br/><sub><b>Equapi</b></sub></a></td>
   </tr>
 </table>
+<!-- APPS:END -->
 
 <a href="https://play.google.com/store/apps/dev?id=5241296680413671492"><img src="https://play.google.com/intl/ja/badges/static/images/badges/en_badge_web_generic.png" width="220" alt="Get it on Google Play"/></a>
 </div>

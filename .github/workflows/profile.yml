@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [ develop ]
-    paths: [ '.github/workflows/profile.yml', 'tools/daily.py' ]
+    paths: [ '.github/workflows/profile.yml', 'tools/daily.py', 'tools/apps.json' ]
 
 permissions:
   contents: write
@@ -118,7 +118,7 @@ jobs:
         run: |
           git config user.name "thiepcong"
           git config user.email "thiepcong12@gmail.com"
-          git add -A -- README.md $(ls -d dist profile 2>/dev/null)
+          git add -A -- README.md tools/apps.json assets $(ls -d dist profile 2>/dev/null)
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
           git commit -m "chore: daily profile refresh $(date -u +%F)"
           for attempt in 1 2 3; do
