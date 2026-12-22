@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Pham Cong Thiep, Software Engineer: mobile, backend and web."/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;13+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;17+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/c%C3%B4ng-thi%E1%BB%87p-ph%E1%BA%A1m-6b2766281"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-<img src="assets/about.svg" width="100%" alt="thiep.dart: class Thiep extends SoftwareEngineer; home Ha Noi, Viet Nam; school PTIT; mobile Flutter, Dart, Kotlin, Java, Swift; ui React, Next.js, HTML, Java Swing; backend Spring, Django, Firebase, MySQL, MongoDB; 13 apps and games on Google Play; motto Keep learning, keep growing."/>
+<img src="assets/about.svg" width="100%" alt="thiep.dart: class Thiep extends SoftwareEngineer; home Ha Noi, Viet Nam; school PTIT; mobile Flutter, Dart, Kotlin, Java, Swift; ui React, Next.js, HTML, Java Swing; backend Spring, Django, Firebase, MySQL, MongoDB; 17 apps and games on Google Play; motto Keep learning, keep growing."/>
 
 ## 🧭 What I do
 
@@ -31,11 +31,12 @@
 <table>
   <tr>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.retrobricks"><img src="https://play-lh.googleusercontent.com/F31GatQMmiEBOma3s2IQHUVrVaIcZQVbDOhs-xjbeuqLiobu-jPKuWMCM0JNeDzzAw5gTJDpe0SCFzuaPxgHoA=s128" width="64" alt="Retro Bricks"/><br/><sub><b>Retro Bricks</b></sub></a><br/><sub>5K+ downloads</sub></td>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.minesweeper.vn"><img src="https://play-lh.googleusercontent.com/TofYQBr7R5d9BBVXno1s0iOZmU5-v-ALG2tn02ebF9RaESReRYyfeNihBPFTotR5CRdLjsgruzZwcCQ8ma6Z=s128" width="64" alt="Minesweeper Classic"/><br/><sub><b>Minesweeper Classic</b></sub></a><br/><sub>500+ downloads</sub></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.colorbloom"><img src="https://play-lh.googleusercontent.com/1DtvWM3bZhwCf1YNkTHwfIlxxyhlP3Mpz5forkBDb9q0vdi8MqYg9SQofPsah09TIuqxHOMM0lbmWjhONxtZMw=s128" width="64" alt="ColorOrchard"/><br/><sub><b>ColorOrchard</b></sub></a><br/><sub>500+ downloads</sub></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.braintrap"><img src="https://play-lh.googleusercontent.com/sE9WTRvT726hmuo7IQsbDDsw6AzDsbDbkmTKchT8kFuopwnQGuCGxlgH0Zjc15GeVovajw4HZJScdwTFa0e_DeI=s128" width="64" alt="Brain Gotcha"/><br/><sub><b>Brain Gotcha</b></sub></a><br/><sub>50+ downloads</sub></td>
-    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.postcardia"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbJOQ_520z-l59j0CP9C9oB7ogu6giyAel55tq3XG5Je1b-iijL9v9NMKH7pzaH7fCVFfBOCSRi_kkpespN0blKGIU-pDM7=s128" width="64" alt="Postcardia"/><br/><sub><b>Postcardia</b></sub></a></td>
   </tr>
   <tr>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.postcardia"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbJOQ_520z-l59j0CP9C9oB7ogu6giyAel55tq3XG5Je1b-iijL9v9NMKH7pzaH7fCVFfBOCSRi_kkpespN0blKGIU-pDM7=s128" width="64" alt="Postcardia"/><br/><sub><b>Postcardia</b></sub></a></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.mosaluz"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYPV8nKxXyXf46ygQVANm8xVI-eYKONd1bG-9LDcevSZdeMNntsnIva7vnPZ-fYXtJcGLypju19VQ5G2V0GcLBtVS6XIQ=s128" width="64" alt="Mosaluz"/><br/><sub><b>Mosaluz</b></sub></a></td>
   </tr>
 </table>
@@ -45,12 +46,17 @@
 <table>
   <tr>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.moneydiary"><img src="https://play-lh.googleusercontent.com/HBGc_nYKbn2bGCwINxajPTSTSbRfgOHjs2ZituA27jEJWSLfPLoxDQtLyAbdsvCBOvczK3wdgOimdU6tkfLPqQ=s128" width="64" alt="Money Diary"/><br/><sub><b>Money Diary</b></sub></a><br/><sub>100+ downloads</sub></td>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.stepcounter"><img src="https://play-lh.googleusercontent.com/bh_5dt6NYCFF7Q5PHwJTIAHmhiGHeRp8FUpAyoQXmxO7AGa9wOvuFng_u2OZaHoBt2luvBq03gjo4CkxnTzJ=s128" width="64" alt="Step Counter"/><br/><sub><b>Step Counter</b></sub></a><br/><sub>100+ downloads</sub></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.randomspin"><img src="https://play-lh.googleusercontent.com/jK8TEm9rSYhK1w44TsFV2WveZB06jLdnI5CYab0AaHFU4ysYrdK2PBsHhE40VWUHKgTETVuQ5Z9zw3aGF_3i=s128" width="64" alt="Random Spin"/><br/><sub><b>Random Spin</b></sub></a><br/><sub>100+ downloads</sub></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.remote.tv"><img src="https://play-lh.googleusercontent.com/U2KRD_YxkSanqNtg7dkStOsniCwlxNRkbuCuWdXwqyqEaDuGhhq6FhuZUljfDE5Ii9LbyJgxjaP92wTvfHg9BA=s128" width="64" alt="TV Remote &amp; Cast"/><br/><sub><b>TV Remote &amp; Cast</b></sub></a><br/><sub>50+ downloads</sub></td>
-    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.cast.tv"><img src="https://play-lh.googleusercontent.com/PlRX1M_AuwDvPKADAEH1Q8Kz1c47UqPOE_hHOF_F1vg5CLMTEADdlinYnn6vwGDSbZusWsRR62uc3CZxwd4Cooc=s128" width="64" alt="Castlume"/><br/><sub><b>Castlume</b></sub></a><br/><sub>10+ downloads</sub></td>
   </tr>
   <tr>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.cast.tv"><img src="https://play-lh.googleusercontent.com/PlRX1M_AuwDvPKADAEH1Q8Kz1c47UqPOE_hHOF_F1vg5CLMTEADdlinYnn6vwGDSbZusWsRR62uc3CZxwd4Cooc=s128" width="64" alt="Castlume"/><br/><sub><b>Castlume</b></sub></a><br/><sub>10+ downloads</sub></td>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.note"><img src="https://play-lh.googleusercontent.com/P459Beo-Ti7HjYL_HOFvNYcmMQ6m6oucd_wkSACiF22-WHdLEWUp8G-Pirpb2AoJ9Rni6B-e8ygyC7yOkTFIsoE=s128" width="64" alt="Take Notes"/><br/><sub><b>Take Notes</b></sub></a><br/><sub>10+ downloads</sub></td>
+    <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.your.health"><img src="https://play-lh.googleusercontent.com/EsRgD3GcuQ3T8pukWvzey8fupSxxd-8p8UfxxmlQgTMGIVlOfeJD_D8j5QL92pe2bNsNXXlX7VRMRglnMqp6=s128" width="64" alt="For Your Health"/><br/><sub><b>For Your Health</b></sub></a><br/><sub>10+ downloads</sub></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.officeo"><img src="https://play-lh.googleusercontent.com/WK4O0S3lmWRin35voMgZkpFQ18w2Ymu15MKuFNp9stwnE7HMEQviPKidLXX5VTPT9XG5GRlBJv6_MC-aEUrO1w=s128" width="64" alt="Officeo"/><br/><sub><b>Officeo</b></sub></a><br/><sub>10+ downloads</sub></td>
+  </tr>
+  <tr>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.focusmanager"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbFcHvxPrZvyKPJ6ZUuQPki_S6RVjesbeUGR9qL1rSYGBAHRdeJrW5HEEaIl8YZc7MRNAY45tegfwZCgDGS4h3tg-1MJg=s128" width="64" alt="Deepfort"/><br/><sub><b>Deepfort</b></sub></a></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.pagelo"><img src="https://play-lh.googleusercontent.com/lIJATMQCkKVFeJlY1gnhCRUg2yYFy56nVaSpIKDaxSi9uqVFnFcsInWFIBoP_UYEsK7XBHL5tolPaWp-ojfl=s128" width="64" alt="Pagelo"/><br/><sub><b>Pagelo</b></sub></a></td>
     <td align="center" width="25%"><a href="https://play.google.com/store/apps/details?id=com.congthiep.equapi"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ=s128" width="64" alt="Equapi"/><br/><sub><b>Equapi</b></sub></a></td>
