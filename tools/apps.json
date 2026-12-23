@@ -4,7 +4,7 @@
     "name": "Retro Bricks",
     "game": true,
     "label": "5,000+",
-    "installs": 5620,
+    "installs": 5633,
     "icon": "https://play-lh.googleusercontent.com/F31GatQMmiEBOma3s2IQHUVrVaIcZQVbDOhs-xjbeuqLiobu-jPKuWMCM0JNeDzzAw5gTJDpe0SCFzuaPxgHoA"
   },
   {
@@ -20,7 +20,7 @@
     "name": "ColorOrchard",
     "game": true,
     "label": "500+",
-    "installs": 571,
+    "installs": 598,
     "icon": "https://play-lh.googleusercontent.com/1DtvWM3bZhwCf1YNkTHwfIlxxyhlP3Mpz5forkBDb9q0vdi8MqYg9SQofPsah09TIuqxHOMM0lbmWjhONxtZMw"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Money Diary",
     "game": false,
     "label": "100+",
-    "installs": 232,
+    "installs": 233,
     "icon": "https://play-lh.googleusercontent.com/HBGc_nYKbn2bGCwINxajPTSTSbRfgOHjs2ZituA27jEJWSLfPLoxDQtLyAbdsvCBOvczK3wdgOimdU6tkfLPqQ"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Castlume",
     "game": false,
     "label": "10+",
-    "installs": 36,
+    "installs": 38,
     "icon": "https://play-lh.googleusercontent.com/PlRX1M_AuwDvPKADAEH1Q8Kz1c47UqPOE_hHOF_F1vg5CLMTEADdlinYnn6vwGDSbZusWsRR62uc3CZxwd4Cooc"
   },
   {
@@ -107,8 +107,8 @@
     "id": "com.congthiep.mosaluz",
     "name": "Mosaluz",
     "game": true,
-    "label": "1+",
-    "installs": 3,
+    "label": "5+",
+    "installs": 5,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYPV8nKxXyXf46ygQVANm8xVI-eYKONd1bG-9LDcevSZdeMNntsnIva7vnPZ-fYXtJcGLypju19VQ5G2V0GcLBtVS6XIQ"
   },
   {
