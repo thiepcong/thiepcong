@@ -4,7 +4,7 @@
     "name": "Retro Bricks",
     "game": true,
     "label": "5,000+",
-    "installs": 5641,
+    "installs": 5655,
     "icon": "https://play-lh.googleusercontent.com/F31GatQMmiEBOma3s2IQHUVrVaIcZQVbDOhs-xjbeuqLiobu-jPKuWMCM0JNeDzzAw5gTJDpe0SCFzuaPxgHoA"
   },
   {
@@ -20,7 +20,7 @@
     "name": "ColorOrchard",
     "game": true,
     "label": "500+",
-    "installs": 609,
+    "installs": 610,
     "icon": "https://play-lh.googleusercontent.com/1DtvWM3bZhwCf1YNkTHwfIlxxyhlP3Mpz5forkBDb9q0vdi8MqYg9SQofPsah09TIuqxHOMM0lbmWjhONxtZMw"
   },
   {
@@ -44,7 +44,7 @@
     "name": "Random Spin",
     "game": false,
     "label": "100+",
-    "installs": 198,
+    "installs": 199,
     "icon": "https://play-lh.googleusercontent.com/jK8TEm9rSYhK1w44TsFV2WveZB06jLdnI5CYab0AaHFU4ysYrdK2PBsHhE40VWUHKgTETVuQ5Z9zw3aGF_3i"
   },
   {
@@ -100,7 +100,7 @@
     "name": "Postcardia",
     "game": true,
     "label": "5+",
-    "installs": 5,
+    "installs": 6,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbJOQ_520z-l59j0CP9C9oB7ogu6giyAel55tq3XG5Je1b-iijL9v9NMKH7pzaH7fCVFfBOCSRi_kkpespN0blKGIU-pDM7"
   },
   {
@@ -131,8 +131,8 @@
     "id": "com.congthiep.equapi",
     "name": "Equapi",
     "game": false,
-    "label": "0+",
-    "installs": 0,
+    "label": "1+",
+    "installs": 1,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ"
   }
 ]

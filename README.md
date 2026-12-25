@@ -93,9 +93,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Welcome every morning with a smile. Look on the new day as another gift from your Creator, another golden opportunity.”*
+> *“Those who can make you believe absurdities can make you commit atrocities.”*
 >
-> — **Og Mandino**
+> — **Voltaire**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -105,7 +105,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-24 (UTC)</sub>
+<sub>Last refreshed: 2026-12-25 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
