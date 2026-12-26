@@ -4,7 +4,7 @@
     "name": "Retro Bricks",
     "game": true,
     "label": "5,000+",
-    "installs": 5655,
+    "installs": 5668,
     "icon": "https://play-lh.googleusercontent.com/F31GatQMmiEBOma3s2IQHUVrVaIcZQVbDOhs-xjbeuqLiobu-jPKuWMCM0JNeDzzAw5gTJDpe0SCFzuaPxgHoA"
   },
   {
@@ -20,7 +20,7 @@
     "name": "ColorOrchard",
     "game": true,
     "label": "500+",
-    "installs": 610,
+    "installs": 615,
     "icon": "https://play-lh.googleusercontent.com/1DtvWM3bZhwCf1YNkTHwfIlxxyhlP3Mpz5forkBDb9q0vdi8MqYg9SQofPsah09TIuqxHOMM0lbmWjhONxtZMw"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Money Diary",
     "game": false,
     "label": "100+",
-    "installs": 233,
+    "installs": 234,
     "icon": "https://play-lh.googleusercontent.com/HBGc_nYKbn2bGCwINxajPTSTSbRfgOHjs2ZituA27jEJWSLfPLoxDQtLyAbdsvCBOvczK3wdgOimdU6tkfLPqQ"
   },
   {
@@ -112,6 +112,14 @@
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYPV8nKxXyXf46ygQVANm8xVI-eYKONd1bG-9LDcevSZdeMNntsnIva7vnPZ-fYXtJcGLypju19VQ5G2V0GcLBtVS6XIQ"
   },
   {
+    "id": "com.congthiep.equapi",
+    "name": "Equapi",
+    "game": false,
+    "label": "1+",
+    "installs": 4,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ"
+  },
+  {
     "id": "com.congthiep.focusmanager",
     "name": "Deepfort",
     "game": false,
@@ -126,13 +134,5 @@
     "label": "1+",
     "installs": 1,
     "icon": "https://play-lh.googleusercontent.com/lIJATMQCkKVFeJlY1gnhCRUg2yYFy56nVaSpIKDaxSi9uqVFnFcsInWFIBoP_UYEsK7XBHL5tolPaWp-ojfl"
-  },
-  {
-    "id": "com.congthiep.equapi",
-    "name": "Equapi",
-    "game": false,
-    "label": "1+",
-    "installs": 1,
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ"
   }
 ]

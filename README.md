@@ -54,9 +54,9 @@
 <br/>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.your.health"><img src="assets/apps/com.congthiep.your.health.svg" width="15.8%" alt="For Your Health"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.officeo"><img src="assets/apps/com.congthiep.officeo.svg" width="15.8%" alt="Officeo"/></a>
+<a href="https://play.google.com/store/apps/details?id=com.congthiep.equapi"><img src="assets/apps/com.congthiep.equapi.svg" width="15.8%" alt="Equapi"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.focusmanager"><img src="assets/apps/com.congthiep.focusmanager.svg" width="15.8%" alt="Deepfort"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.pagelo"><img src="assets/apps/com.congthiep.pagelo.svg" width="15.8%" alt="Pagelo"/></a>
-<a href="https://play.google.com/store/apps/details?id=com.congthiep.equapi"><img src="assets/apps/com.congthiep.equapi.svg" width="15.8%" alt="Equapi"/></a>
 </p>
 <!-- APPS:END -->
 
@@ -93,9 +93,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Those who can make you believe absurdities can make you commit atrocities.”*
+> *“A man, as a general rule, owes very little to what he is born with - a man is what he makes of himself.”*
 >
-> — **Voltaire**
+> — **Alexander Graham Bell**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -105,7 +105,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-25 (UTC)</sub>
+<sub>Last refreshed: 2026-12-26 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
