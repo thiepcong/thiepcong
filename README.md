@@ -93,9 +93,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“A man, as a general rule, owes very little to what he is born with - a man is what he makes of himself.”*
+> *“If you can't feed a hundred people, then feed just one.”*
 >
-> — **Alexander Graham Bell**
+> — **Mother Teresa**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -105,7 +105,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-26 (UTC)</sub>
+<sub>Last refreshed: 2026-12-27 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
