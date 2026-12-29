@@ -93,9 +93,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Sometimes your joy is the source of your smile, but sometimes your smile can be the source of your joy.”*
+> *“It is easy to love your friend, but sometimes the hardest lesson to learn is to love your enemy.”*
 >
-> — **Thich Nhat Hanh**
+> — **Sun Tzu**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -105,7 +105,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-28 (UTC)</sub>
+<sub>Last refreshed: 2026-12-29 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
