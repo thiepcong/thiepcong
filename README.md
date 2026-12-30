@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Pham Cong Thiep, Software Engineer: mobile, backend and web."/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;Building+with+AI+agents;17+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=620&lines=Software+Engineer+from+Viet+Nam;Mobile+%C2%B7+Backend+%C2%B7+Web;Building+with+AI+agents;18+apps+%26+games+live+on+Google+Play;Keep+learning%2C+keep+growing" alt="Software Engineer from Viet Nam. Mobile, backend, web."/></a>
 
 <p>
   <a href="https://www.linkedin.com/in/c%C3%B4ng-thi%E1%BB%87p-ph%E1%BA%A1m-6b2766281"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About me
 
-<img src="assets/about.svg" width="100%" alt="thiep.dart: class Thiep extends SoftwareEngineer; home Ha Noi, Viet Nam; school PTIT; mobile Flutter, Dart, Kotlin, Java, Swift; ui React, Next.js, HTML, Java Swing; backend Spring, Django, Firebase, MySQL, MongoDB; 17 apps and games on Google Play; motto Keep learning, keep growing."/>
+<img src="assets/about.svg" width="100%" alt="thiep.dart: class Thiep extends SoftwareEngineer; home Ha Noi, Viet Nam; school PTIT; mobile Flutter, Dart, Kotlin, Java, Swift; ui React, Next.js, HTML, Java Swing; backend Spring, Django, Firebase, MySQL, MongoDB; 18 apps and games on Google Play; motto Keep learning, keep growing."/>
 
 ## 🧭 What I do
 
@@ -40,6 +40,8 @@
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.braintrap"><img src="assets/apps/com.congthiep.braintrap.svg" width="15.8%" alt="Brain Gotcha"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.postcardia"><img src="assets/apps/com.congthiep.postcardia.svg" width="15.8%" alt="Postcardia"/></a>
 <a href="https://play.google.com/store/apps/details?id=com.congthiep.mosaluz"><img src="assets/apps/com.congthiep.mosaluz.svg" width="15.8%" alt="Mosaluz"/></a>
+<br/>
+<a href="https://play.google.com/store/apps/details?id=com.congthiep.lanewolf"><img src="assets/apps/com.congthiep.lanewolf.svg" width="15.8%" alt="Lane Wolf"/></a>
 </p>
 
 ### 🧰 Apps
@@ -93,9 +95,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“It is easy to love your friend, but sometimes the hardest lesson to learn is to love your enemy.”*
+> *“Focus is a matter of deciding what things you're not going to do.”*
 >
-> — **Sun Tzu**
+> — **John Carmack**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -105,7 +107,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2026-12-29 (UTC)</sub>
+<sub>Last refreshed: 2026-12-30 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
