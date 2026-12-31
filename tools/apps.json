@@ -4,7 +4,7 @@
     "name": "Retro Bricks",
     "game": true,
     "label": "5,000+",
-    "installs": 5725,
+    "installs": 5736,
     "icon": "https://play-lh.googleusercontent.com/F31GatQMmiEBOma3s2IQHUVrVaIcZQVbDOhs-xjbeuqLiobu-jPKuWMCM0JNeDzzAw5gTJDpe0SCFzuaPxgHoA"
   },
   {
@@ -20,7 +20,7 @@
     "name": "ColorOrchard",
     "game": true,
     "label": "500+",
-    "installs": 628,
+    "installs": 634,
     "icon": "https://play-lh.googleusercontent.com/1DtvWM3bZhwCf1YNkTHwfIlxxyhlP3Mpz5forkBDb9q0vdi8MqYg9SQofPsah09TIuqxHOMM0lbmWjhONxtZMw"
   },
   {
@@ -28,7 +28,7 @@
     "name": "Money Diary",
     "game": false,
     "label": "100+",
-    "installs": 236,
+    "installs": 237,
     "icon": "https://play-lh.googleusercontent.com/HBGc_nYKbn2bGCwINxajPTSTSbRfgOHjs2ZituA27jEJWSLfPLoxDQtLyAbdsvCBOvczK3wdgOimdU6tkfLPqQ"
   },
   {
@@ -44,15 +44,15 @@
     "name": "Random Spin",
     "game": false,
     "label": "100+",
-    "installs": 199,
-    "icon": "https://play-lh.googleusercontent.com/jK8TEm9rSYhK1w44TsFV2WveZB06jLdnI5CYab0AaHFU4ysYrdK2PBsHhE40VWUHKgTETVuQ5Z9zw3aGF_3i"
+    "installs": 200,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYgK7_q-E6_CzaVKyNhJLU0OucUgoQHCtNRZBKZYHIZh_ksr1DvtzN3pwKEF9IY4o_00lX0DmCDK_C2a7TvIGRf3s2stWfJ"
   },
   {
     "id": "com.congthiep.remote.tv",
     "name": "TV Remote & Cast",
     "game": false,
     "label": "50+",
-    "installs": 88,
+    "installs": 89,
     "icon": "https://play-lh.googleusercontent.com/U2KRD_YxkSanqNtg7dkStOsniCwlxNRkbuCuWdXwqyqEaDuGhhq6FhuZUljfDE5Ii9LbyJgxjaP92wTvfHg9BA"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Castlume",
     "game": false,
     "label": "10+",
-    "installs": 44,
+    "installs": 45,
     "icon": "https://play-lh.googleusercontent.com/PlRX1M_AuwDvPKADAEH1Q8Kz1c47UqPOE_hHOF_F1vg5CLMTEADdlinYnn6vwGDSbZusWsRR62uc3CZxwd4Cooc"
   },
   {
@@ -116,7 +116,7 @@
     "name": "Equapi",
     "game": false,
     "label": "5+",
-    "installs": 5,
+    "installs": 6,
     "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ4JTXzcalkaGRXJIeCE7a3bR0SCfx5HrkAT--HOKurFrsUYP3kRGFghP1PuiCsUy8cEmT4bSvuyXJFWrqJ00_oavhGjQ"
   },
   {
@@ -139,8 +139,16 @@
     "id": "com.congthiep.lanewolf",
     "name": "Lane Wolf",
     "game": true,
+    "label": "1+",
+    "installs": 1,
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZJcvapS3jn9nR6Oqs7dvGEQ-n1KJ-ifsi_erVBRZKusIEJZrCN0tc2qDEBYRr1gnJ2vN5BhaTKydHR1uJzfzleJtNnABY"
+  },
+  {
+    "id": "com.congthiep.lanewolfmoto",
+    "name": "Lane Wolf Moto",
+    "game": true,
     "label": "0+",
     "installs": 0,
-    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZJcvapS3jn9nR6Oqs7dvGEQ-n1KJ-ifsi_erVBRZKusIEJZrCN0tc2qDEBYRr1gnJ2vN5BhaTKydHR1uJzfzleJtNnABY"
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYRfRF0dROJ0dJfDIjRBchV8neoNNKpKg7rJwvo-kkY68JvhiqaDcNirkvANyJuiexthfNiQzyLnIb693QKnnH9iqvHzTs"
   }
 ]
