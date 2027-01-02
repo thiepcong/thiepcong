@@ -98,9 +98,9 @@
 ## 💬 Quote of the day
 
 <!-- QUOTE:START -->
-> *“Remember that this moment is not your life, it's just a moment in your life. Focus on what is in front of you, right now.”*
+> *“Become the kind of leader that people would follow voluntarily, even if you had no title or position.”*
 >
-> — **Ryan Holiday**
+> — **Brian Tracy**
 <!-- QUOTE:END -->
 
 <div align="center">
@@ -110,7 +110,7 @@
 <a href="https://github.com/thiepcong?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/thiepcong?style=flat-square&color=22D3EE&label=Stars" alt="Stars"/></a>
 <br/>
 <!-- UPDATED:START -->
-<sub>Last refreshed: 2027-01-01 (UTC)</sub>
+<sub>Last refreshed: 2027-01-02 (UTC)</sub>
 <!-- UPDATED:END -->
 
 </div>
